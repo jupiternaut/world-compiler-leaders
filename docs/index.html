@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="从世界模型、规划和机器人控制，到编译器 IR、领域优化与形式化验证的领军人物图鉴。">
+    <meta name="theme-color" content="#f6f6f2">
+    <meta property="og:title" content="World Compiler Leaders｜世界编译领军人物图鉴">
+    <meta property="og:description" content="谁正在把语言变成可执行、可验证的现实行动？">
+    <title>World Compiler Leaders｜世界编译领军人物图鉴</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="返回顶部">
+        <span class="wordmark-mark">WC</span>
+        <span>WORLD COMPILER<br>LEADERS</span>
+      </a>
+      <nav aria-label="主要导航">
+        <a href="#atlas">人物图鉴</a>
+        <a href="#thesis">系统命题</a>
+        <a href="https://github.com/jupiternaut/world-compiler-leaders" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="kicker">FIELD GUIDE / 2026</p>
+          <h1 id="page-title"><span>世界如何</span><br>被编译？</h1>
+          <p class="hero-deck">语言可以描述目标，但只有世界模型、规划、运行时和验收共同工作，语言才能成为现实行动。</p>
+          <div class="hero-meta">
+            <span>08 位代表人物</span>
+            <span>02 种编译口径</span>
+            <span>01 条闭环执行链</span>
+          </div>
+        </div>
+        <div class="hero-thesis" id="thesis">
+          <div class="thesis-index">01 / THESIS</div>
+          <blockquote>“编译不是世界唯一重要的过程，却是从知道跨越到做到的关键桥梁。”</blockquote>
+          <p>本图鉴把宽口径的现实行动编译，与窄口径的程序编译放进同一张人才地图。</p>
+        </div>
+      </section>
+
+      <section class="portrait-band" aria-label="人物索引">
+        <div class="band-label">THE ROSTER</div>
+        <div class="portrait-strip" id="portrait-strip"></div>
+      </section>
+
+      <section class="pipeline" aria-label="现实世界编译流程">
+        <div><b>01</b><span>语言意图</span></div>
+        <div><b>02</b><span>世界状态</span></div>
+        <div><b>03</b><span>Action IR</span></div>
+        <div><b>04</b><span>规划与控制</span></div>
+        <div><b>05</b><span>独立验收</span></div>
+      </section>
+
+      <section class="atlas" id="atlas" aria-labelledby="atlas-title">
+        <div class="atlas-head">
+          <div>
+            <p class="kicker">02 / PEOPLE</p>
+            <h2 id="atlas-title">人物图鉴</h2>
+          </div>
+          <div class="filters" role="group" aria-label="筛选人物口径">
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">全部 <span>08</span></button>
+            <button type="button" class="filter" data-filter="broad" aria-pressed="false">宽口径 <span>05</span></button>
+            <button type="button" class="filter" data-filter="narrow" aria-pressed="false">窄口径 <span>03</span></button>
+          </div>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="profile-list" id="profile-list"></div>
+      </section>
+
+      <section class="closing" aria-labelledby="closing-title">
+        <p class="kicker">03 / THE STACK</p>
+        <h2 id="closing-title">没有一个人<br>覆盖完整世界。</h2>
+        <p>真正的世界编译器，需要同时具备表示、规划、学习、控制、优化与证明。这个项目记录的不是一份名人榜，而是一张尚未被完整组织起来的技术栈。</p>
+        <a class="source-link" href="https://github.com/jupiternaut/world-compiler-leaders/blob/main/SOURCES.md" target="_blank" rel="noreferrer">查看全部一手来源 ↗</a>
+      </section>
+    </main>
+
+    <footer>
+      <span>WORLD COMPILER LEADERS</span>
+      <span>PUBLIC-SOURCE RESEARCH ATLAS</span>
+      <span>UPDATED 2026-07-10</span>
+    </footer>
+
+    <script src="leaders.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
